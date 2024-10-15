@@ -1,1 +1,1 @@
-t
+Default branch live at: https://quotly.eu
