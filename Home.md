@@ -1,1 +1,1 @@
-Welcome to the quotly-frontend wiki!
+- [Get Started](../Get%20Started)
