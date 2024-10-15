@@ -1,2 +1,2 @@
-- [Get Started](../Get%20Started)
-- [Features](../Features)
+- [Get Started](Get%20Started)
+- [Features](Features)
