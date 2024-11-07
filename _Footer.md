@@ -1,1 +1,1 @@
-Default branch live at: https://quotly.eu
+`main` branch live at: https://quotly.eu
