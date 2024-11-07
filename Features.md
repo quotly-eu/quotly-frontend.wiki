@@ -42,7 +42,8 @@ Hierüber wird es ganz einfach möglich sein, Endpunkte zu triggern und ganz ein
 ```tsx
 import React from 'react';
 import { useFetch } from 'hooks/useFetch';
-import { ApiContext } from 'contexts/ApiContext';
+
+import { ApiContext } from 'contexts/ApiContext/ApiContext';
 
 import { User } from 'types/User.type';
 
