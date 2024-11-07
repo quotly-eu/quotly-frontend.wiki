@@ -5,7 +5,7 @@ Um weitere Übersetzungen hinzuzufügen, aktualisiere die Submodule bzw. das Rep
 
 Siehe Nutzung: https://react.i18next.com/
 
-**Beispiel:**
+## Beispiel
 ```tsx
 import React from 'react';
 import { useTranslation } from 'react-i18next';
